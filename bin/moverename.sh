@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # shellcheck disable=SC1090
+# shellcheck source=bin/arg-parser.sh
 # shellcheck disable=SC2001
 # shellcheck disable=SC2006
 
@@ -46,7 +47,7 @@ else
 		exit 1;
 	fi
 
-	files=(`find "$FROM" -name "$PATTERN" -type f `)
+	mapfile -t files < <(find "$FROM" -name "$PATTERN" -type f)
 
  	#printf '%s\n' "${files[@]}";
 	for matchfile in "${files[@]}"; do

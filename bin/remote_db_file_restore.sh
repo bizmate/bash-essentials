@@ -16,7 +16,7 @@ if [[ $FILE_NAME = *".gz" ]]; then
 	gunzip "$FILE_NAME"
 
 	suffix=".gz"
-	FILE_NAME=${FILE_NAME%$suffix}
+	FILE_NAME=${FILE_NAME%"$suffix"}
 	echo "Gunzipped into $FILE_NAME"
 fi
 

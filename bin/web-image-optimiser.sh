@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # shellcheck disable=SC1090
+# shellcheck source=bin/arg-parser.sh
 
 # Inspired by https://developers.google.com/speed/docs/insights/OptimizeImages
 set -e
