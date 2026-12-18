@@ -19,6 +19,7 @@ TODO: look into https://github.com/bpkg/bpkg
 ## [Natwest bank statements naming script](./docs/NATWEST_STATEMENT_RENAME.md)
 ## [Simple Retention](./docs/SIMPLE_RETENTION.md)
 ## [Rsync Remote Retention](./docs/RSYNC_REMOTE_RETENTION.md)
+## [SMART disk health check](./docs/SMARTCTL_CHECK.md)
 
 ## Docker Compose check for X amount of 0 exited processes
 When running docker-compose up in detached mode the processes/containers might not be ready or might fail after sometime
